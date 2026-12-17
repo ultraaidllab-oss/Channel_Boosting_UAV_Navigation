@@ -1,0 +1,107 @@
+behaviors:
+  DroneSwarm_Target1:
+    trainer_type: ppo
+    hyperparameters:
+      batch_size: 2048
+      buffer_size: 40960
+      learning_rate: 0.0003
+      beta: 0.01
+      epsilon: 0.2
+      lambd: 0.92
+      num_epoch: 4
+      learning_rate_schedule: linear
+      beta_schedule: linear
+      epsilon_schedule: linear
+    network_settings:
+      normalize: true              # MUST be 2 spaces from network_settings
+      shared_critic: false
+      hidden_units: 512
+      num_layers: 2
+      critic_hidden_units: 512
+      critic_num_layers: 2
+      activation: silu
+      vis_encode_type: simple
+      num_heads: 4
+      memory:         # Enabling LSTM memory
+        memory_size: 128
+        sequence_length: 64
+        
+    reward_signals:
+      extrinsic:
+        gamma: 0.995
+        strength: 1.0
+        
+     
+    keep_checkpoints: 100 #20
+    checkpoint_interval: 20000 #25000
+    max_steps: 10000000
+    time_horizon: 512 #320 160
+    summary_freq: 2500 #5000
+    threaded: true
+
+  DroneSwarm_Target2:
+    trainer_type: ppo
+    hyperparameters:
+      batch_size: 2048
+      buffer_size: 40960
+      learning_rate: 0.0005
+      beta: 0.015
+      epsilon: 0.25
+      lambd: 0.95
+      num_epoch: 4
+      learning_rate_schedule: linear
+      beta_schedule: constant
+      epsilon_schedule: linear
+    network_settings:
+      normalize: true
+      shared_critic: false
+      hidden_units: 512
+      num_layers: 2
+      critic_hidden_units: 512
+      critic_num_layers: 2
+      activation: silu
+      vis_encode_type: simple
+      num_heads: 4
+      memory:
+        memory_size: 128
+        sequence_length: 64      
+        
+    reward_signals:
+      extrinsic:
+        gamma: 0.995
+        strength: 1.0
+      
+
+    keep_checkpoints: 25
+    checkpoint_interval: 20000 #25000
+    max_steps: 10000000
+    time_horizon: 512
+    summary_freq: 2500
+    threaded: true
+
+environment_parameters:  
+  # ===== FULL DIFFICULTY — CONSTANT for the entire run (no difficulty curriculum) =====
+  target_speed_t1: 12.0
+  target_speed_t2: 12.0
+  spawn_distance_factor: 1.0
+  obstacle_penalty_scale: 1.0
+  
+  separation_penalty_scale: 1.0
+  hold_duration_t1: 5.0
+  hold_duration_t2: 5.0
+  hold_tolerance_radius: 6.0 #6
+  coverage_gate: 0.60
+  success_gate: 0.25
+  collision_penalty_t1: 1.0      # constant (verified INERT)
+  collision_penalty_t2: 1.0
+
+  # ===== EMERGENCY HELPER: 
+  emergency_intervention_t1: 0.0
+  emergency_intervention_t2: 0.0
+
+  # ===== VORONOI CONTROL: held FIXED at 0.2 for the entire 10M steps =====
+  # No curriculum block. This is the ONLY difference from p46.yaml's Voronoi section.
+  voronoi_guidance_weight_t1: 0.2
+  voronoi_guidance_weight_t2: 0.2
+
+  

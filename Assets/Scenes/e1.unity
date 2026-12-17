@@ -1,0 +1,4765 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!29 &1
+OcclusionCullingSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_OcclusionBakeSettings:
+    smallestOccluder: 5
+    smallestHole: 0.25
+    backfaceThreshold: 100
+  m_SceneGUID: 00000000000000000000000000000000
+  m_OcclusionCullingData: {fileID: 0}
+--- !u!104 &2
+RenderSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 10
+  m_Fog: 0
+  m_FogColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  m_FogMode: 3
+  m_FogDensity: 0.01
+  m_LinearFogStart: 0
+  m_LinearFogEnd: 300
+  m_AmbientSkyColor: {r: 0.212, g: 0.227, b: 0.259, a: 1}
+  m_AmbientEquatorColor: {r: 0.114, g: 0.125, b: 0.133, a: 1}
+  m_AmbientGroundColor: {r: 0.047, g: 0.043, b: 0.035, a: 1}
+  m_AmbientIntensity: 1
+  m_AmbientMode: 0
+  m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
+  m_SkyboxMaterial: {fileID: 10304, guid: 0000000000000000f000000000000000, type: 0}
+  m_HaloStrength: 0.5
+  m_FlareStrength: 1
+  m_FlareFadeSpeed: 3
+  m_HaloTexture: {fileID: 0}
+  m_SpotCookie: {fileID: 10001, guid: 0000000000000000e000000000000000, type: 0}
+  m_DefaultReflectionMode: 0
+  m_DefaultReflectionResolution: 128
+  m_ReflectionBounces: 1
+  m_ReflectionIntensity: 1
+  m_CustomReflection: {fileID: 0}
+  m_Sun: {fileID: 170076734}
+  m_UseRadianceAmbientProbe: 0
+--- !u!157 &3
+LightmapSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 13
+  m_BakeOnSceneLoad: 1
+  m_GISettings:
+    serializedVersion: 2
+    m_BounceScale: 1
+    m_IndirectOutputScale: 1
+    m_AlbedoBoost: 1
+    m_EnvironmentLightingMode: 0
+    m_EnableBakedLightmaps: 1
+    m_EnableRealtimeLightmaps: 0
+  m_LightmapEditorSettings:
+    serializedVersion: 12
+    m_Resolution: 2
+    m_BakeResolution: 10
+    m_AtlasSize: 512
+    m_AO: 0
+    m_AOMaxDistance: 1
+    m_CompAOExponent: 1
+    m_CompAOExponentDirect: 0
+    m_ExtractAmbientOcclusion: 0
+    m_Padding: 2
+    m_LightmapParameters: {fileID: 0}
+    m_LightmapsBakeMode: 1
+    m_TextureCompression: 1
+    m_ReflectionCompression: 2
+    m_MixedBakeMode: 2
+    m_BakeBackend: 1
+    m_PVRSampling: 1
+    m_PVRDirectSampleCount: 32
+    m_PVRSampleCount: 256
+    m_PVRBounces: 2
+    m_PVREnvironmentSampleCount: 256
+    m_PVREnvironmentReferencePointCount: 2048
+    m_PVRFilteringMode: 2
+    m_PVRDenoiserTypeDirect: 0
+    m_PVRDenoiserTypeIndirect: 0
+    m_PVRDenoiserTypeAO: 0
+    m_PVRFilterTypeDirect: 0
+    m_PVRFilterTypeIndirect: 0
+    m_PVRFilterTypeAO: 0
+    m_PVREnvironmentMIS: 0
+    m_PVRCulling: 1
+    m_PVRFilteringGaussRadiusDirect: 1
+    m_PVRFilteringGaussRadiusIndirect: 1
+    m_PVRFilteringGaussRadiusAO: 1
+    m_PVRFilteringAtrousPositionSigmaDirect: 0.5
+    m_PVRFilteringAtrousPositionSigmaIndirect: 2
+    m_PVRFilteringAtrousPositionSigmaAO: 1
+    m_ExportTrainingData: 0
+    m_TrainingDataDestination: TrainingData
+    m_LightProbeSampleCountMultiplier: 4
+  m_LightingDataAsset: {fileID: 112000000, guid: 94b22d70105cce04d9352178f8911573,
+    type: 2}
+  m_LightingSettings: {fileID: 4890085278179872738, guid: 73f8cd3984c0f6a4eb38c6607de7b1fb,
+    type: 2}
+--- !u!196 &4
+NavMeshSettings:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_BuildSettings:
+    serializedVersion: 3
+    agentTypeID: 0
+    agentRadius: 0.5
+    agentHeight: 2
+    agentSlope: 45
+    agentClimb: 0.4
+    ledgeDropHeight: 0
+    maxJumpAcrossDistance: 0
+    minRegionArea: 2
+    manualCellSize: 0
+    cellSize: 0.16666667
+    manualTileSize: 0
+    tileSize: 256
+    buildHeightMesh: 0
+    maxJobWorkers: 0
+    preserveTilesOutsideBounds: 0
+    debug:
+      m_Flags: 0
+  m_NavMeshData: {fileID: 0}
+--- !u!1 &170076733
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 170076735}
+  - component: {fileID: 170076734}
+  m_Layer: 0
+  m_Name: Light
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!108 &170076734
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 170076733}
+  m_Enabled: 1
+  serializedVersion: 11
+  m_Type: 1
+  m_Color: {r: 1, g: 0.95686275, b: 0.8392157, a: 1}
+  m_Intensity: 1
+  m_Range: 10
+  m_SpotAngle: 30
+  m_InnerSpotAngle: 21.80208
+  m_CookieSize: 10
+  m_Shadows:
+    m_Type: 2
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 1
+    m_Bias: 0.05
+    m_NormalBias: 0.4
+    m_NearPlane: 0.2
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 1
+  m_LightShadowCasterMode: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 1
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
+  m_ShadowRadius: 0
+  m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
+--- !u!4 &170076735
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 170076733}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.40821788, y: -0.23456968, z: 0.10938163, w: 0.8754261}
+  m_LocalPosition: {x: 0, y: 3000, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 50, y: -30, z: 0}
+--- !u!1 &324051129
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 324051130}
+  - component: {fileID: 324051136}
+  - component: {fileID: 324051135}
+  - component: {fileID: 324051134}
+  - component: {fileID: 324051133}
+  - component: {fileID: 324051132}
+  - component: {fileID: 324051131}
+  - component: {fileID: 324051137}
+  - component: {fileID: 324051139}
+  - component: {fileID: 324051140}
+  m_Layer: 11
+  m_Name: UAV (6)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &324051130
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 324051129}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 3, y: 3, z: 3}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2070803413}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &324051131
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 324051129}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a5c9d521e5ef4759a8246a07d52221e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  DecisionPeriod: 20
+  DecisionStep: 10
+  TakeActionsBetweenDecisions: 1
+--- !u!114 &324051132
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 324051129}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f14ddd5461628bf4d84397457667723c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  agentParameters:
+    maxStep: 0
+  hasUpgradedFromAgentParameters: 1
+  MaxStep: 3000
+  DebugMode: 0
+  RandomizeInitialPosition: 1
+  Stage1: 0
+  Stage2: 0
+  Stage3: 0
+  UAV: {fileID: 324051130}
+  rep_gain: 1
+  attractiveGain: 10
+  repulsiveGain: 5
+  currentTarget: {fileID: 1439770922}
+  ObstacleDetectionRange: 10
+  ObstacleLayer:
+    serializedVersion: 2
+    m_Bits: 256
+  RotationSpeed: 10
+  velocidadMax: 5
+  useDestinationMoverLogic: 0
+  fallbackToDestinationMover: 0.3
+  useBearingBasedObservations: 1
+  smoothTurning: 1
+  maxTurnRate: 180
+  useIMUObservations: 1
+  maxAcceleration: 50
+  maxAngularVelocity: 10
+  currentEulerAngles: {x: 0, y: 0, z: 0}
+  currentAcceleration: {x: 0, y: 0, z: 0}
+  currentAngularVelocity: {x: 0, y: 0, z: 0}
+  hasReachedTarget: 0
+  completionOrder: -1
+  currentAttractiveForce: {x: 0, y: 0, z: 0}
+  currentDirectionToTarget: {x: 0, y: 0, z: 0}
+  currentDistanceToTarget: 0
+  sensorUpdateFrequency: 10
+  formationUpdateFrequency: 5
+  lastGPSUpdate: 0
+  lastIMUUpdate: 0
+  useGPSNavigation: 1
+  gpsSensor: {fileID: 0}
+  hybridNavigation: 1
+  gpsToUnitySwitch: 50
+  gpsWaypoints: []
+  useGPSWaypoints: 0
+  currentGPS:
+    latitude: 0
+    longitude: 0
+    altitude: 0
+    horizontalAccuracy: 0
+    verticalAccuracy: 0
+    speed: 0
+    course: 0
+    isValid: 0
+  targetGPS:
+    latitude: 0
+    longitude: 0
+    altitude: 0
+    horizontalAccuracy: 0
+    verticalAccuracy: 0
+    speed: 0
+    course: 0
+    isValid: 0
+  isGPSValid: 0
+  currentGPSBearing: 0
+  gpsDistanceToTarget: 0
+  currentNavMode: 0
+  totalStepReward: 0
+  ClusterRadius: 10
+  minSafeDistance: 1
+  progressWeight: 1
+  alignmentWeight: 1
+  proximityWeight: 1
+  cohesionWeight: 1.5
+  targetBalanceWeight: 1
+  communicationWeight: 1
+  obstacleAvoidanceWeight: 1
+  uavAvoidanceWeight: 0.5
+  timeEfficiencyWeight: 1
+  imuStabilityWeight: 0.1
+  gpsNavigationWeight: 0.15
+  bearingPrecisionWeight: 0.1
+  sensorFusionWeight: 0.05
+  maxAllowableAccel: 20
+  maxAllowableAngVel: 5
+  stabilityThreshold: 0.5
+  minGPSAccuracy: 10
+  maxGPSAccuracy: 3
+  optimalNavigationDistance: 100
+  rewardBudgetPerStep: 1
+  useAdaptiveGaussian: 1
+  enableRewardDebug: 0
+--- !u!114 &324051133
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 324051129}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d1c4e0b1822b495aa52bc52839ecb30, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_BrainParameters:
+    VectorObservationSize: 179
+    NumStackedVectorObservations: 8
+    m_ActionSpec:
+      m_NumContinuousActions: 3
+      BranchSizes: 05000000
+    VectorActionSize: 
+    VectorActionDescriptions: []
+    VectorActionSpaceType: 1
+    hasUpgradedBrainParametersWithActionSpec: 1
+  m_Model: {fileID: 0}
+  m_InferenceDevice: 1
+  m_BehaviorType: 0
+  m_BehaviorName: DroneSwarm_Target2
+  TeamId: 0
+  m_UseChildSensors: 1
+  m_UseChildActuators: 1
+  m_DeterministicInference: 0
+  m_ObservableAttributeHandling: 0
+--- !u!135 &324051134
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 324051129}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &324051135
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 324051129}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 7df5b10ce30598e4684ba0303f54bd89, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 0
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &324051136
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 324051129}
+  m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &324051137
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 324051129}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86f2ee844b3191948b91ba42c2fe7eb8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  agentParameters:
+    maxStep: 0
+  hasUpgradedFromAgentParameters: 1
+  MaxStep: 3000
+  DebugMode: 0
+  RandomizeInitialPosition: 1
+  Stage1: 0
+  Stage2: 0
+  Stage3: 0
+  UAV: {fileID: 324051130}
+  rep_gain: 1
+  attractiveGain: 10
+  repulsiveGain: 5
+  currentTarget: {fileID: 1439770922}
+  ObstacleDetectionRange: 10
+  ObstacleLayer:
+    serializedVersion: 2
+    m_Bits: 256
+  RotationSpeed: 10
+  velocidadMax: 20
+  useDestinationMoverLogic: 0
+  fallbackToDestinationMover: 0.3
+  useBearingBasedObservations: 1
+  smoothTurning: 1
+  maxTurnRate: 180
+  useIMUObservations: 1
+  maxAcceleration: 50
+  maxAngularVelocity: 10
+  currentEulerAngles: {x: 0, y: 0, z: 0}
+  currentAcceleration: {x: 0, y: 0, z: 0}
+  currentAngularVelocity: {x: 0, y: 0, z: 0}
+  hasReachedTarget: 0
+  completionOrder: -1
+  currentAttractiveForce: {x: 0, y: 0, z: 0}
+  currentDirectionToTarget: {x: 0, y: 0, z: 0}
+  currentDistanceToTarget: 0
+  sensorUpdateFrequency: 10
+  formationUpdateFrequency: 5
+  lastGPSUpdate: 0
+  lastIMUUpdate: 0
+  useGPSNavigation: 1
+  gpsSensor: {fileID: 0}
+  hybridNavigation: 1
+  gpsToUnitySwitch: 50
+  gpsWaypoints: []
+  useGPSWaypoints: 0
+  currentGPS:
+    latitude: 0
+    longitude: 0
+    altitude: 0
+    horizontalAccuracy: 0
+    verticalAccuracy: 0
+    speed: 0
+    course: 0
+    isValid: 0
+  targetGPS:
+    latitude: 0
+    longitude: 0
+    altitude: 0
+    horizontalAccuracy: 0
+    verticalAccuracy: 0
+    speed: 0
+    course: 0
+    isValid: 0
+  isGPSValid: 0
+  currentGPSBearing: 0
+  gpsDistanceToTarget: 0
+  currentNavMode: 0
+--- !u!114 &324051139
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 324051129}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 88b6042bc9a5d4aa58d931eae49442e5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  agentParameters:
+    maxStep: 0
+  hasUpgradedFromAgentParameters: 1
+  MaxStep: 3000
+--- !u!54 &324051140
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 324051129}
+  serializedVersion: 4
+  m_Mass: 1
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
+--- !u!1 &534669902
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 534669905}
+  - component: {fileID: 534669904}
+  m_Layer: 0
+  m_Name: Camera
+  m_TagString: MainCamera
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!20 &534669904
+Camera:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 534669902}
+  m_Enabled: 1
+  serializedVersion: 2
+  m_ClearFlags: 2
+  m_BackGroundColor: {r: 0.19215687, g: 0.3019608, b: 0.4745098, a: 0}
+  m_projectionMatrixMode: 1
+  m_GateFitMode: 2
+  m_FOVAxisMode: 0
+  m_Iso: 200
+  m_ShutterSpeed: 0.005
+  m_Aperture: 16
+  m_FocusDistance: 10
+  m_FocalLength: 50
+  m_BladeCount: 5
+  m_Curvature: {x: 2, y: 11}
+  m_BarrelClipping: 0.25
+  m_Anamorphism: 0
+  m_SensorSize: {x: 36, y: 24}
+  m_LensShift: {x: 0, y: 0}
+  m_NormalizedViewPortRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+  near clip plane: 0.3
+  far clip plane: 1000
+  field of view: 60
+  orthographic: 0
+  orthographic size: 5
+  m_Depth: -1
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingPath: -1
+  m_TargetTexture: {fileID: 0}
+  m_TargetDisplay: 0
+  m_TargetEye: 3
+  m_HDR: 1
+  m_AllowMSAA: 1
+  m_AllowDynamicResolution: 0
+  m_ForceIntoRT: 0
+  m_OcclusionCulling: 1
+  m_StereoConvergence: 10
+  m_StereoSeparation: 0.022
+--- !u!4 &534669905
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 534669902}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.08717229, y: 0.8995905, z: -0.21045253, w: -0.37262273}
+  m_LocalPosition: {x: 99.75033, y: 53.356297, z: 100.14155}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &577125340
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 577125342}
+  - component: {fileID: 577125343}
+  m_Layer: 11
+  m_Name: swarm_controller
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &577125342
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 577125340}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 62.047913, y: -22.10231, z: -4.2096863}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &577125343
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 577125340}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 57ebb014e43385343ad471be9179b862, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targets:
+  - {fileID: 1895648373}
+  - {fileID: 1439770922}
+  completedTargets: []
+  targetReachDistance: 2
+  swarmAgents: []
+  totalSwarmReward: 0
+  totalTargetsReached: 0
+  missionStartTime: 0
+  missionComplete: 0
+  enableLoadBalancing: 1
+  loadBalanceWeight: 2
+  debugMode: 1
+--- !u!1 &819459372
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 819459373}
+  - component: {fileID: 819459379}
+  - component: {fileID: 819459378}
+  - component: {fileID: 819459377}
+  - component: {fileID: 819459376}
+  - component: {fileID: 819459375}
+  - component: {fileID: 819459374}
+  - component: {fileID: 819459380}
+  - component: {fileID: 819459382}
+  - component: {fileID: 819459383}
+  m_Layer: 11
+  m_Name: UAV (7)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &819459373
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 819459372}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 3, y: 3, z: 3}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2070803413}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &819459374
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 819459372}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a5c9d521e5ef4759a8246a07d52221e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  DecisionPeriod: 20
+  DecisionStep: 10
+  TakeActionsBetweenDecisions: 1
+--- !u!114 &819459375
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 819459372}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f14ddd5461628bf4d84397457667723c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  agentParameters:
+    maxStep: 0
+  hasUpgradedFromAgentParameters: 1
+  MaxStep: 3000
+  DebugMode: 0
+  RandomizeInitialPosition: 1
+  Stage1: 0
+  Stage2: 0
+  Stage3: 0
+  UAV: {fileID: 819459373}
+  rep_gain: 1
+  attractiveGain: 10
+  repulsiveGain: 5
+  currentTarget: {fileID: 1895648373}
+  ObstacleDetectionRange: 10
+  ObstacleLayer:
+    serializedVersion: 2
+    m_Bits: 256
+  RotationSpeed: 10
+  velocidadMax: 5
+  useDestinationMoverLogic: 0
+  fallbackToDestinationMover: 0.3
+  useBearingBasedObservations: 1
+  smoothTurning: 1
+  maxTurnRate: 180
+  useIMUObservations: 1
+  maxAcceleration: 50
+  maxAngularVelocity: 10
+  currentEulerAngles: {x: 0, y: 0, z: 0}
+  currentAcceleration: {x: 0, y: 0, z: 0}
+  currentAngularVelocity: {x: 0, y: 0, z: 0}
+  hasReachedTarget: 0
+  completionOrder: -1
+  currentAttractiveForce: {x: 0, y: 0, z: 0}
+  currentDirectionToTarget: {x: 0, y: 0, z: 0}
+  currentDistanceToTarget: 0
+  sensorUpdateFrequency: 10
+  formationUpdateFrequency: 5
+  lastGPSUpdate: 0
+  lastIMUUpdate: 0
+  useGPSNavigation: 1
+  gpsSensor: {fileID: 0}
+  hybridNavigation: 1
+  gpsToUnitySwitch: 50
+  gpsWaypoints: []
+  useGPSWaypoints: 0
+  currentGPS:
+    latitude: 0
+    longitude: 0
+    altitude: 0
+    horizontalAccuracy: 0
+    verticalAccuracy: 0
+    speed: 0
+    course: 0
+    isValid: 0
+  targetGPS:
+    latitude: 0
+    longitude: 0
+    altitude: 0
+    horizontalAccuracy: 0
+    verticalAccuracy: 0
+    speed: 0
+    course: 0
+    isValid: 0
+  isGPSValid: 0
+  currentGPSBearing: 0
+  gpsDistanceToTarget: 0
+  currentNavMode: 0
+  totalStepReward: 0
+  ClusterRadius: 10
+  minSafeDistance: 1
+  progressWeight: 1
+  alignmentWeight: 1
+  proximityWeight: 1
+  cohesionWeight: 1.5
+  targetBalanceWeight: 1
+  communicationWeight: 1
+  obstacleAvoidanceWeight: 1
+  uavAvoidanceWeight: 0.5
+  timeEfficiencyWeight: 1
+  imuStabilityWeight: 0.1
+  gpsNavigationWeight: 0.15
+  bearingPrecisionWeight: 0.1
+  sensorFusionWeight: 0.05
+  maxAllowableAccel: 20
+  maxAllowableAngVel: 5
+  stabilityThreshold: 0.5
+  minGPSAccuracy: 10
+  maxGPSAccuracy: 3
+  optimalNavigationDistance: 100
+  rewardBudgetPerStep: 1
+  useAdaptiveGaussian: 1
+  enableRewardDebug: 0
+--- !u!114 &819459376
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 819459372}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d1c4e0b1822b495aa52bc52839ecb30, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_BrainParameters:
+    VectorObservationSize: 179
+    NumStackedVectorObservations: 8
+    m_ActionSpec:
+      m_NumContinuousActions: 3
+      BranchSizes: 05000000
+    VectorActionSize: 
+    VectorActionDescriptions: []
+    VectorActionSpaceType: 1
+    hasUpgradedBrainParametersWithActionSpec: 1
+  m_Model: {fileID: 0}
+  m_InferenceDevice: 1
+  m_BehaviorType: 0
+  m_BehaviorName: DroneSwarm_Target1
+  TeamId: 0
+  m_UseChildSensors: 1
+  m_UseChildActuators: 1
+  m_DeterministicInference: 0
+  m_ObservableAttributeHandling: 0
+--- !u!135 &819459377
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 819459372}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &819459378
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 819459372}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 7df5b10ce30598e4684ba0303f54bd89, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 0
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &819459379
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 819459372}
+  m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &819459380
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 819459372}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86f2ee844b3191948b91ba42c2fe7eb8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  agentParameters:
+    maxStep: 0
+  hasUpgradedFromAgentParameters: 1
+  MaxStep: 3000
+  DebugMode: 0
+  RandomizeInitialPosition: 1
+  Stage1: 0
+  Stage2: 0
+  Stage3: 0
+  UAV: {fileID: 819459373}
+  rep_gain: 1
+  attractiveGain: 10
+  repulsiveGain: 5
+  currentTarget: {fileID: 1895648373}
+  ObstacleDetectionRange: 10
+  ObstacleLayer:
+    serializedVersion: 2
+    m_Bits: 256
+  RotationSpeed: 10
+  velocidadMax: 20
+  useDestinationMoverLogic: 0
+  fallbackToDestinationMover: 0.3
+  useBearingBasedObservations: 1
+  smoothTurning: 1
+  maxTurnRate: 180
+  useIMUObservations: 1
+  maxAcceleration: 50
+  maxAngularVelocity: 10
+  currentEulerAngles: {x: 0, y: 0, z: 0}
+  currentAcceleration: {x: 0, y: 0, z: 0}
+  currentAngularVelocity: {x: 0, y: 0, z: 0}
+  hasReachedTarget: 0
+  completionOrder: -1
+  currentAttractiveForce: {x: 0, y: 0, z: 0}
+  currentDirectionToTarget: {x: 0, y: 0, z: 0}
+  currentDistanceToTarget: 0
+  sensorUpdateFrequency: 10
+  formationUpdateFrequency: 5
+  lastGPSUpdate: 0
+  lastIMUUpdate: 0
+  useGPSNavigation: 1
+  gpsSensor: {fileID: 0}
+  hybridNavigation: 1
+  gpsToUnitySwitch: 50
+  gpsWaypoints: []
+  useGPSWaypoints: 0
+  currentGPS:
+    latitude: 0
+    longitude: 0
+    altitude: 0
+    horizontalAccuracy: 0
+    verticalAccuracy: 0
+    speed: 0
+    course: 0
+    isValid: 0
+  targetGPS:
+    latitude: 0
+    longitude: 0
+    altitude: 0
+    horizontalAccuracy: 0
+    verticalAccuracy: 0
+    speed: 0
+    course: 0
+    isValid: 0
+  isGPSValid: 0
+  currentGPSBearing: 0
+  gpsDistanceToTarget: 0
+  currentNavMode: 0
+--- !u!114 &819459382
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 819459372}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 88b6042bc9a5d4aa58d931eae49442e5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  agentParameters:
+    maxStep: 0
+  hasUpgradedFromAgentParameters: 1
+  MaxStep: 3000
+--- !u!54 &819459383
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 819459372}
+  serializedVersion: 4
+  m_Mass: 1
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
+--- !u!1 &890410852
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 890410853}
+  - component: {fileID: 890410859}
+  - component: {fileID: 890410858}
+  - component: {fileID: 890410857}
+  - component: {fileID: 890410856}
+  - component: {fileID: 890410855}
+  - component: {fileID: 890410854}
+  - component: {fileID: 890410860}
+  - component: {fileID: 890410862}
+  - component: {fileID: 890410863}
+  m_Layer: 11
+  m_Name: UAV (8)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &890410853
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 890410852}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 3, y: 3, z: 3}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2070803413}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &890410854
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 890410852}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a5c9d521e5ef4759a8246a07d52221e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  DecisionPeriod: 20
+  DecisionStep: 10
+  TakeActionsBetweenDecisions: 1
+--- !u!114 &890410855
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 890410852}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f14ddd5461628bf4d84397457667723c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  agentParameters:
+    maxStep: 0
+  hasUpgradedFromAgentParameters: 1
+  MaxStep: 3000
+  DebugMode: 0
+  RandomizeInitialPosition: 1
+  Stage1: 0
+  Stage2: 0
+  Stage3: 0
+  UAV: {fileID: 890410853}
+  rep_gain: 1
+  attractiveGain: 10
+  repulsiveGain: 5
+  currentTarget: {fileID: 1439770922}
+  ObstacleDetectionRange: 10
+  ObstacleLayer:
+    serializedVersion: 2
+    m_Bits: 256
+  RotationSpeed: 10
+  velocidadMax: 5
+  useDestinationMoverLogic: 0
+  fallbackToDestinationMover: 0.3
+  useBearingBasedObservations: 1
+  smoothTurning: 1
+  maxTurnRate: 180
+  useIMUObservations: 1
+  maxAcceleration: 50
+  maxAngularVelocity: 10
+  currentEulerAngles: {x: 0, y: 0, z: 0}
+  currentAcceleration: {x: 0, y: 0, z: 0}
+  currentAngularVelocity: {x: 0, y: 0, z: 0}
+  hasReachedTarget: 0
+  completionOrder: -1
+  currentAttractiveForce: {x: 0, y: 0, z: 0}
+  currentDirectionToTarget: {x: 0, y: 0, z: 0}
+  currentDistanceToTarget: 0
+  sensorUpdateFrequency: 10
+  formationUpdateFrequency: 5
+  lastGPSUpdate: 0
+  lastIMUUpdate: 0
+  useGPSNavigation: 1
+  gpsSensor: {fileID: 0}
+  hybridNavigation: 1
+  gpsToUnitySwitch: 50
+  gpsWaypoints: []
+  useGPSWaypoints: 0
+  currentGPS:
+    latitude: 0
+    longitude: 0
+    altitude: 0
+    horizontalAccuracy: 0
+    verticalAccuracy: 0
+    speed: 0
+    course: 0
+    isValid: 0
+  targetGPS:
+    latitude: 0
+    longitude: 0
+    altitude: 0
+    horizontalAccuracy: 0
+    verticalAccuracy: 0
+    speed: 0
+    course: 0
+    isValid: 0
+  isGPSValid: 0
+  currentGPSBearing: 0
+  gpsDistanceToTarget: 0
+  currentNavMode: 0
+  totalStepReward: 0
+  ClusterRadius: 10
+  minSafeDistance: 1
+  progressWeight: 1
+  alignmentWeight: 1
+  proximityWeight: 1
+  cohesionWeight: 1.5
+  targetBalanceWeight: 1
+  communicationWeight: 1
+  obstacleAvoidanceWeight: 1
+  uavAvoidanceWeight: 0.5
+  timeEfficiencyWeight: 1
+  imuStabilityWeight: 0.1
+  gpsNavigationWeight: 0.15
+  bearingPrecisionWeight: 0.1
+  sensorFusionWeight: 0.05
+  maxAllowableAccel: 20
+  maxAllowableAngVel: 5
+  stabilityThreshold: 0.5
+  minGPSAccuracy: 10
+  maxGPSAccuracy: 3
+  optimalNavigationDistance: 100
+  rewardBudgetPerStep: 1
+  useAdaptiveGaussian: 1
+  enableRewardDebug: 0
+--- !u!114 &890410856
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 890410852}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d1c4e0b1822b495aa52bc52839ecb30, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_BrainParameters:
+    VectorObservationSize: 179
+    NumStackedVectorObservations: 8
+    m_ActionSpec:
+      m_NumContinuousActions: 3
+      BranchSizes: 05000000
+    VectorActionSize: 
+    VectorActionDescriptions: []
+    VectorActionSpaceType: 1
+    hasUpgradedBrainParametersWithActionSpec: 1
+  m_Model: {fileID: 0}
+  m_InferenceDevice: 1
+  m_BehaviorType: 0
+  m_BehaviorName: DroneSwarm_Target2
+  TeamId: 0
+  m_UseChildSensors: 1
+  m_UseChildActuators: 1
+  m_DeterministicInference: 0
+  m_ObservableAttributeHandling: 0
+--- !u!135 &890410857
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 890410852}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &890410858
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 890410852}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 7df5b10ce30598e4684ba0303f54bd89, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 0
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &890410859
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 890410852}
+  m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &890410860
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 890410852}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86f2ee844b3191948b91ba42c2fe7eb8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  agentParameters:
+    maxStep: 0
+  hasUpgradedFromAgentParameters: 1
+  MaxStep: 3000
+  DebugMode: 0
+  RandomizeInitialPosition: 1
+  Stage1: 0
+  Stage2: 0
+  Stage3: 0
+  UAV: {fileID: 890410853}
+  rep_gain: 1
+  attractiveGain: 10
+  repulsiveGain: 5
+  currentTarget: {fileID: 1439770922}
+  ObstacleDetectionRange: 10
+  ObstacleLayer:
+    serializedVersion: 2
+    m_Bits: 256
+  RotationSpeed: 10
+  velocidadMax: 20
+  useDestinationMoverLogic: 0
+  fallbackToDestinationMover: 0.3
+  useBearingBasedObservations: 1
+  smoothTurning: 1
+  maxTurnRate: 180
+  useIMUObservations: 1
+  maxAcceleration: 50
+  maxAngularVelocity: 10
+  currentEulerAngles: {x: 0, y: 0, z: 0}
+  currentAcceleration: {x: 0, y: 0, z: 0}
+  currentAngularVelocity: {x: 0, y: 0, z: 0}
+  hasReachedTarget: 0
+  completionOrder: -1
+  currentAttractiveForce: {x: 0, y: 0, z: 0}
+  currentDirectionToTarget: {x: 0, y: 0, z: 0}
+  currentDistanceToTarget: 0
+  sensorUpdateFrequency: 10
+  formationUpdateFrequency: 5
+  lastGPSUpdate: 0
+  lastIMUUpdate: 0
+  useGPSNavigation: 1
+  gpsSensor: {fileID: 0}
+  hybridNavigation: 1
+  gpsToUnitySwitch: 50
+  gpsWaypoints: []
+  useGPSWaypoints: 0
+  currentGPS:
+    latitude: 0
+    longitude: 0
+    altitude: 0
+    horizontalAccuracy: 0
+    verticalAccuracy: 0
+    speed: 0
+    course: 0
+    isValid: 0
+  targetGPS:
+    latitude: 0
+    longitude: 0
+    altitude: 0
+    horizontalAccuracy: 0
+    verticalAccuracy: 0
+    speed: 0
+    course: 0
+    isValid: 0
+  isGPSValid: 0
+  currentGPSBearing: 0
+  gpsDistanceToTarget: 0
+  currentNavMode: 0
+--- !u!114 &890410862
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 890410852}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 88b6042bc9a5d4aa58d931eae49442e5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  agentParameters:
+    maxStep: 0
+  hasUpgradedFromAgentParameters: 1
+  MaxStep: 3000
+--- !u!54 &890410863
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 890410852}
+  serializedVersion: 4
+  m_Mass: 1
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
+--- !u!1001 &995499164
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 5948308267927432123, guid: 7e2917c39052f18488df8d4a77b57379,
+        type: 3}
+      propertyPath: m_Icon
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 5948308267927432123, guid: 7e2917c39052f18488df8d4a77b57379,
+        type: 3}
+      propertyPath: m_Name
+      value: GroundObstacle
+      objectReference: {fileID: 0}
+    - target: {fileID: 5948308267927432123, guid: 7e2917c39052f18488df8d4a77b57379,
+        type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 7269145320790421700, guid: 7e2917c39052f18488df8d4a77b57379,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 37.03359
+      objectReference: {fileID: 0}
+    - target: {fileID: 7269145320790421700, guid: 7e2917c39052f18488df8d4a77b57379,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7269145320790421700, guid: 7e2917c39052f18488df8d4a77b57379,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 75.01666
+      objectReference: {fileID: 0}
+    - target: {fileID: 7269145320790421700, guid: 7e2917c39052f18488df8d4a77b57379,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7269145320790421700, guid: 7e2917c39052f18488df8d4a77b57379,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7269145320790421700, guid: 7e2917c39052f18488df8d4a77b57379,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7269145320790421700, guid: 7e2917c39052f18488df8d4a77b57379,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7269145320790421700, guid: 7e2917c39052f18488df8d4a77b57379,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7269145320790421700, guid: 7e2917c39052f18488df8d4a77b57379,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7269145320790421700, guid: 7e2917c39052f18488df8d4a77b57379,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 7e2917c39052f18488df8d4a77b57379, type: 3}
+--- !u!1 &1026218524
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1026218525}
+  - component: {fileID: 1026218531}
+  - component: {fileID: 1026218530}
+  - component: {fileID: 1026218529}
+  - component: {fileID: 1026218528}
+  - component: {fileID: 1026218527}
+  - component: {fileID: 1026218526}
+  - component: {fileID: 1026218532}
+  - component: {fileID: 1026218534}
+  - component: {fileID: 1026218535}
+  m_Layer: 11
+  m_Name: UAV (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1026218525
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1026218524}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 3, y: 3, z: 3}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2070803413}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1026218526
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1026218524}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a5c9d521e5ef4759a8246a07d52221e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  DecisionPeriod: 20
+  DecisionStep: 10
+  TakeActionsBetweenDecisions: 1
+--- !u!114 &1026218527
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1026218524}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f14ddd5461628bf4d84397457667723c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  agentParameters:
+    maxStep: 0
+  hasUpgradedFromAgentParameters: 1
+  MaxStep: 3000
+  DebugMode: 0
+  RandomizeInitialPosition: 1
+  Stage1: 0
+  Stage2: 0
+  Stage3: 0
+  UAV: {fileID: 1026218525}
+  rep_gain: 1
+  attractiveGain: 10
+  repulsiveGain: 5
+  currentTarget: {fileID: 1895648373}
+  ObstacleDetectionRange: 10
+  ObstacleLayer:
+    serializedVersion: 2
+    m_Bits: 256
+  RotationSpeed: 10
+  velocidadMax: 5
+  useDestinationMoverLogic: 0
+  fallbackToDestinationMover: 0.3
+  useBearingBasedObservations: 1
+  smoothTurning: 1
+  maxTurnRate: 180
+  useIMUObservations: 1
+  maxAcceleration: 50
+  maxAngularVelocity: 10
+  currentEulerAngles: {x: 0, y: 0, z: 0}
+  currentAcceleration: {x: 0, y: 0, z: 0}
+  currentAngularVelocity: {x: 0, y: 0, z: 0}
+  hasReachedTarget: 0
+  completionOrder: -1
+  currentAttractiveForce: {x: 0, y: 0, z: 0}
+  currentDirectionToTarget: {x: 0, y: 0, z: 0}
+  currentDistanceToTarget: 0
+  sensorUpdateFrequency: 10
+  formationUpdateFrequency: 5
+  lastGPSUpdate: 0
+  lastIMUUpdate: 0
+  useGPSNavigation: 1
+  gpsSensor: {fileID: 0}
+  hybridNavigation: 1
+  gpsToUnitySwitch: 50
+  gpsWaypoints: []
+  useGPSWaypoints: 0
+  currentGPS:
+    latitude: 0
+    longitude: 0
+    altitude: 0
+    horizontalAccuracy: 0
+    verticalAccuracy: 0
+    speed: 0
+    course: 0
+    isValid: 0
+  targetGPS:
+    latitude: 0
+    longitude: 0
+    altitude: 0
+    horizontalAccuracy: 0
+    verticalAccuracy: 0
+    speed: 0
+    course: 0
+    isValid: 0
+  isGPSValid: 0
+  currentGPSBearing: 0
+  gpsDistanceToTarget: 0
+  currentNavMode: 0
+  totalStepReward: 0
+  ClusterRadius: 10
+  minSafeDistance: 1
+  progressWeight: 1
+  alignmentWeight: 1
+  proximityWeight: 1
+  cohesionWeight: 1.5
+  targetBalanceWeight: 1
+  communicationWeight: 1
+  obstacleAvoidanceWeight: 1
+  uavAvoidanceWeight: 0.5
+  timeEfficiencyWeight: 1
+  imuStabilityWeight: 0.1
+  gpsNavigationWeight: 0.15
+  bearingPrecisionWeight: 0.1
+  sensorFusionWeight: 0.05
+  maxAllowableAccel: 20
+  maxAllowableAngVel: 5
+  stabilityThreshold: 0.5
+  minGPSAccuracy: 10
+  maxGPSAccuracy: 3
+  optimalNavigationDistance: 100
+  rewardBudgetPerStep: 1
+  useAdaptiveGaussian: 1
+  enableRewardDebug: 0
+--- !u!114 &1026218528
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1026218524}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d1c4e0b1822b495aa52bc52839ecb30, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_BrainParameters:
+    VectorObservationSize: 179
+    NumStackedVectorObservations: 8
+    m_ActionSpec:
+      m_NumContinuousActions: 3
+      BranchSizes: 05000000
+    VectorActionSize: 
+    VectorActionDescriptions: []
+    VectorActionSpaceType: 1
+    hasUpgradedBrainParametersWithActionSpec: 1
+  m_Model: {fileID: 0}
+  m_InferenceDevice: 1
+  m_BehaviorType: 0
+  m_BehaviorName: DroneSwarm_Target1
+  TeamId: 0
+  m_UseChildSensors: 1
+  m_UseChildActuators: 1
+  m_DeterministicInference: 0
+  m_ObservableAttributeHandling: 0
+--- !u!135 &1026218529
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1026218524}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &1026218530
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1026218524}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 7df5b10ce30598e4684ba0303f54bd89, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 0
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &1026218531
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1026218524}
+  m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1026218532
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1026218524}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86f2ee844b3191948b91ba42c2fe7eb8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  agentParameters:
+    maxStep: 0
+  hasUpgradedFromAgentParameters: 1
+  MaxStep: 3000
+  DebugMode: 0
+  RandomizeInitialPosition: 1
+  Stage1: 0
+  Stage2: 0
+  Stage3: 0
+  UAV: {fileID: 1026218525}
+  rep_gain: 1
+  attractiveGain: 10
+  repulsiveGain: 5
+  currentTarget: {fileID: 1895648373}
+  ObstacleDetectionRange: 10
+  ObstacleLayer:
+    serializedVersion: 2
+    m_Bits: 256
+  RotationSpeed: 10
+  velocidadMax: 20
+  useDestinationMoverLogic: 0
+  fallbackToDestinationMover: 0.3
+  useBearingBasedObservations: 1
+  smoothTurning: 1
+  maxTurnRate: 180
+  useIMUObservations: 1
+  maxAcceleration: 50
+  maxAngularVelocity: 10
+  currentEulerAngles: {x: 0, y: 0, z: 0}
+  currentAcceleration: {x: 0, y: 0, z: 0}
+  currentAngularVelocity: {x: 0, y: 0, z: 0}
+  hasReachedTarget: 0
+  completionOrder: -1
+  currentAttractiveForce: {x: 0, y: 0, z: 0}
+  currentDirectionToTarget: {x: 0, y: 0, z: 0}
+  currentDistanceToTarget: 0
+  sensorUpdateFrequency: 10
+  formationUpdateFrequency: 5
+  lastGPSUpdate: 0
+  lastIMUUpdate: 0
+  useGPSNavigation: 1
+  gpsSensor: {fileID: 0}
+  hybridNavigation: 1
+  gpsToUnitySwitch: 50
+  gpsWaypoints: []
+  useGPSWaypoints: 0
+  currentGPS:
+    latitude: 0
+    longitude: 0
+    altitude: 0
+    horizontalAccuracy: 0
+    verticalAccuracy: 0
+    speed: 0
+    course: 0
+    isValid: 0
+  targetGPS:
+    latitude: 0
+    longitude: 0
+    altitude: 0
+    horizontalAccuracy: 0
+    verticalAccuracy: 0
+    speed: 0
+    course: 0
+    isValid: 0
+  isGPSValid: 0
+  currentGPSBearing: 0
+  gpsDistanceToTarget: 0
+  currentNavMode: 0
+--- !u!114 &1026218534
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1026218524}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 88b6042bc9a5d4aa58d931eae49442e5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  agentParameters:
+    maxStep: 0
+  hasUpgradedFromAgentParameters: 1
+  MaxStep: 3000
+--- !u!54 &1026218535
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1026218524}
+  serializedVersion: 4
+  m_Mass: 1
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
+--- !u!1 &1059482307
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1059482308}
+  - component: {fileID: 1059482314}
+  - component: {fileID: 1059482313}
+  - component: {fileID: 1059482312}
+  - component: {fileID: 1059482311}
+  - component: {fileID: 1059482310}
+  - component: {fileID: 1059482309}
+  - component: {fileID: 1059482315}
+  - component: {fileID: 1059482317}
+  - component: {fileID: 1059482318}
+  m_Layer: 11
+  m_Name: UAV (5)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1059482308
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1059482307}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 3, y: 3, z: 3}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2070803413}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1059482309
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1059482307}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a5c9d521e5ef4759a8246a07d52221e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  DecisionPeriod: 20
+  DecisionStep: 10
+  TakeActionsBetweenDecisions: 1
+--- !u!114 &1059482310
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1059482307}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f14ddd5461628bf4d84397457667723c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  agentParameters:
+    maxStep: 0
+  hasUpgradedFromAgentParameters: 1
+  MaxStep: 3000
+  DebugMode: 0
+  RandomizeInitialPosition: 1
+  Stage1: 0
+  Stage2: 0
+  Stage3: 0
+  UAV: {fileID: 1059482308}
+  rep_gain: 1
+  attractiveGain: 10
+  repulsiveGain: 5
+  currentTarget: {fileID: 1895648373}
+  ObstacleDetectionRange: 10
+  ObstacleLayer:
+    serializedVersion: 2
+    m_Bits: 256
+  RotationSpeed: 10
+  velocidadMax: 5
+  useDestinationMoverLogic: 0
+  fallbackToDestinationMover: 0.3
+  useBearingBasedObservations: 1
+  smoothTurning: 1
+  maxTurnRate: 180
+  useIMUObservations: 1
+  maxAcceleration: 50
+  maxAngularVelocity: 10
+  currentEulerAngles: {x: 0, y: 0, z: 0}
+  currentAcceleration: {x: 0, y: 0, z: 0}
+  currentAngularVelocity: {x: 0, y: 0, z: 0}
+  hasReachedTarget: 0
+  completionOrder: -1
+  currentAttractiveForce: {x: 0, y: 0, z: 0}
+  currentDirectionToTarget: {x: 0, y: 0, z: 0}
+  currentDistanceToTarget: 0
+  sensorUpdateFrequency: 10
+  formationUpdateFrequency: 5
+  lastGPSUpdate: 0
+  lastIMUUpdate: 0
+  useGPSNavigation: 1
+  gpsSensor: {fileID: 0}
+  hybridNavigation: 1
+  gpsToUnitySwitch: 50
+  gpsWaypoints: []
+  useGPSWaypoints: 0
+  currentGPS:
+    latitude: 0
+    longitude: 0
+    altitude: 0
+    horizontalAccuracy: 0
+    verticalAccuracy: 0
+    speed: 0
+    course: 0
+    isValid: 0
+  targetGPS:
+    latitude: 0
+    longitude: 0
+    altitude: 0
+    horizontalAccuracy: 0
+    verticalAccuracy: 0
+    speed: 0
+    course: 0
+    isValid: 0
+  isGPSValid: 0
+  currentGPSBearing: 0
+  gpsDistanceToTarget: 0
+  currentNavMode: 0
+  totalStepReward: 0
+  ClusterRadius: 10
+  minSafeDistance: 1
+  progressWeight: 1
+  alignmentWeight: 1
+  proximityWeight: 1
+  cohesionWeight: 1.5
+  targetBalanceWeight: 1
+  communicationWeight: 1
+  obstacleAvoidanceWeight: 1
+  uavAvoidanceWeight: 0.5
+  timeEfficiencyWeight: 1
+  imuStabilityWeight: 0.1
+  gpsNavigationWeight: 0.15
+  bearingPrecisionWeight: 0.1
+  sensorFusionWeight: 0.05
+  maxAllowableAccel: 20
+  maxAllowableAngVel: 5
+  stabilityThreshold: 0.5
+  minGPSAccuracy: 10
+  maxGPSAccuracy: 3
+  optimalNavigationDistance: 100
+  rewardBudgetPerStep: 1
+  useAdaptiveGaussian: 1
+  enableRewardDebug: 0
+--- !u!114 &1059482311
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1059482307}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d1c4e0b1822b495aa52bc52839ecb30, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_BrainParameters:
+    VectorObservationSize: 179
+    NumStackedVectorObservations: 8
+    m_ActionSpec:
+      m_NumContinuousActions: 3
+      BranchSizes: 05000000
+    VectorActionSize: 
+    VectorActionDescriptions: []
+    VectorActionSpaceType: 1
+    hasUpgradedBrainParametersWithActionSpec: 1
+  m_Model: {fileID: 0}
+  m_InferenceDevice: 1
+  m_BehaviorType: 0
+  m_BehaviorName: DroneSwarm_Target1
+  TeamId: 0
+  m_UseChildSensors: 1
+  m_UseChildActuators: 1
+  m_DeterministicInference: 0
+  m_ObservableAttributeHandling: 0
+--- !u!135 &1059482312
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1059482307}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &1059482313
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1059482307}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 7df5b10ce30598e4684ba0303f54bd89, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 0
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &1059482314
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1059482307}
+  m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1059482315
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1059482307}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86f2ee844b3191948b91ba42c2fe7eb8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  agentParameters:
+    maxStep: 0
+  hasUpgradedFromAgentParameters: 1
+  MaxStep: 3000
+  DebugMode: 0
+  RandomizeInitialPosition: 1
+  Stage1: 0
+  Stage2: 0
+  Stage3: 0
+  UAV: {fileID: 1059482308}
+  rep_gain: 1
+  attractiveGain: 10
+  repulsiveGain: 5
+  currentTarget: {fileID: 1895648373}
+  ObstacleDetectionRange: 10
+  ObstacleLayer:
+    serializedVersion: 2
+    m_Bits: 256
+  RotationSpeed: 10
+  velocidadMax: 20
+  useDestinationMoverLogic: 0
+  fallbackToDestinationMover: 0.3
+  useBearingBasedObservations: 1
+  smoothTurning: 1
+  maxTurnRate: 180
+  useIMUObservations: 1
+  maxAcceleration: 50
+  maxAngularVelocity: 10
+  currentEulerAngles: {x: 0, y: 0, z: 0}
+  currentAcceleration: {x: 0, y: 0, z: 0}
+  currentAngularVelocity: {x: 0, y: 0, z: 0}
+  hasReachedTarget: 0
+  completionOrder: -1
+  currentAttractiveForce: {x: 0, y: 0, z: 0}
+  currentDirectionToTarget: {x: 0, y: 0, z: 0}
+  currentDistanceToTarget: 0
+  sensorUpdateFrequency: 10
+  formationUpdateFrequency: 5
+  lastGPSUpdate: 0
+  lastIMUUpdate: 0
+  useGPSNavigation: 1
+  gpsSensor: {fileID: 0}
+  hybridNavigation: 1
+  gpsToUnitySwitch: 50
+  gpsWaypoints: []
+  useGPSWaypoints: 0
+  currentGPS:
+    latitude: 0
+    longitude: 0
+    altitude: 0
+    horizontalAccuracy: 0
+    verticalAccuracy: 0
+    speed: 0
+    course: 0
+    isValid: 0
+  targetGPS:
+    latitude: 0
+    longitude: 0
+    altitude: 0
+    horizontalAccuracy: 0
+    verticalAccuracy: 0
+    speed: 0
+    course: 0
+    isValid: 0
+  isGPSValid: 0
+  currentGPSBearing: 0
+  gpsDistanceToTarget: 0
+  currentNavMode: 0
+--- !u!114 &1059482317
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1059482307}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 88b6042bc9a5d4aa58d931eae49442e5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  agentParameters:
+    maxStep: 0
+  hasUpgradedFromAgentParameters: 1
+  MaxStep: 3000
+--- !u!54 &1059482318
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1059482307}
+  serializedVersion: 4
+  m_Mass: 1
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
+--- !u!1 &1287996336
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1287996337}
+  - component: {fileID: 1287996338}
+  m_Layer: 8
+  m_Name: Obstacles
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1287996337
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1287996336}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2070803413}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1287996338
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1287996336}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1b98d764c6457a64096024a6684c9cd9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Space3D: 1
+  Prefab:
+  - {fileID: 2258305356535229233, guid: c338e746e2c9c734eb47b23262254dba, type: 3}
+  MinSize: 1
+  MaxSize: 10
+  Density: 30
+--- !u!1 &1367181380
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1367181381}
+  - component: {fileID: 1367181387}
+  - component: {fileID: 1367181386}
+  - component: {fileID: 1367181385}
+  - component: {fileID: 1367181384}
+  - component: {fileID: 1367181383}
+  - component: {fileID: 1367181382}
+  - component: {fileID: 1367181388}
+  - component: {fileID: 1367181390}
+  - component: {fileID: 1367181391}
+  m_Layer: 11
+  m_Name: UAV (2)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1367181381
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1367181380}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 3, y: 3, z: 3}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2070803413}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1367181382
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1367181380}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a5c9d521e5ef4759a8246a07d52221e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  DecisionPeriod: 20
+  DecisionStep: 10
+  TakeActionsBetweenDecisions: 1
+--- !u!114 &1367181383
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1367181380}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f14ddd5461628bf4d84397457667723c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  agentParameters:
+    maxStep: 0
+  hasUpgradedFromAgentParameters: 1
+  MaxStep: 3000
+  DebugMode: 0
+  RandomizeInitialPosition: 1
+  Stage1: 0
+  Stage2: 0
+  Stage3: 0
+  UAV: {fileID: 1367181381}
+  rep_gain: 1
+  attractiveGain: 10
+  repulsiveGain: 5
+  currentTarget: {fileID: 1439770922}
+  ObstacleDetectionRange: 10
+  ObstacleLayer:
+    serializedVersion: 2
+    m_Bits: 256
+  RotationSpeed: 10
+  velocidadMax: 5
+  useDestinationMoverLogic: 0
+  fallbackToDestinationMover: 0.3
+  useBearingBasedObservations: 1
+  smoothTurning: 1
+  maxTurnRate: 180
+  useIMUObservations: 1
+  maxAcceleration: 50
+  maxAngularVelocity: 10
+  currentEulerAngles: {x: 0, y: 0, z: 0}
+  currentAcceleration: {x: 0, y: 0, z: 0}
+  currentAngularVelocity: {x: 0, y: 0, z: 0}
+  hasReachedTarget: 0
+  completionOrder: -1
+  currentAttractiveForce: {x: 0, y: 0, z: 0}
+  currentDirectionToTarget: {x: 0, y: 0, z: 0}
+  currentDistanceToTarget: 0
+  sensorUpdateFrequency: 10
+  formationUpdateFrequency: 5
+  lastGPSUpdate: 0
+  lastIMUUpdate: 0
+  useGPSNavigation: 1
+  gpsSensor: {fileID: 0}
+  hybridNavigation: 1
+  gpsToUnitySwitch: 50
+  gpsWaypoints: []
+  useGPSWaypoints: 0
+  currentGPS:
+    latitude: 0
+    longitude: 0
+    altitude: 0
+    horizontalAccuracy: 0
+    verticalAccuracy: 0
+    speed: 0
+    course: 0
+    isValid: 0
+  targetGPS:
+    latitude: 0
+    longitude: 0
+    altitude: 0
+    horizontalAccuracy: 0
+    verticalAccuracy: 0
+    speed: 0
+    course: 0
+    isValid: 0
+  isGPSValid: 0
+  currentGPSBearing: 0
+  gpsDistanceToTarget: 0
+  currentNavMode: 0
+  totalStepReward: 0
+  ClusterRadius: 10
+  minSafeDistance: 1
+  progressWeight: 1
+  alignmentWeight: 1
+  proximityWeight: 1
+  cohesionWeight: 1.5
+  targetBalanceWeight: 1
+  communicationWeight: 1
+  obstacleAvoidanceWeight: 1
+  uavAvoidanceWeight: 0.5
+  timeEfficiencyWeight: 1
+  imuStabilityWeight: 0.1
+  gpsNavigationWeight: 0.15
+  bearingPrecisionWeight: 0.1
+  sensorFusionWeight: 0.05
+  maxAllowableAccel: 20
+  maxAllowableAngVel: 5
+  stabilityThreshold: 0.5
+  minGPSAccuracy: 10
+  maxGPSAccuracy: 3
+  optimalNavigationDistance: 100
+  rewardBudgetPerStep: 1
+  useAdaptiveGaussian: 1
+  enableRewardDebug: 0
+--- !u!114 &1367181384
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1367181380}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d1c4e0b1822b495aa52bc52839ecb30, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_BrainParameters:
+    VectorObservationSize: 179
+    NumStackedVectorObservations: 8
+    m_ActionSpec:
+      m_NumContinuousActions: 3
+      BranchSizes: 05000000
+    VectorActionSize: 
+    VectorActionDescriptions: []
+    VectorActionSpaceType: 1
+    hasUpgradedBrainParametersWithActionSpec: 1
+  m_Model: {fileID: 0}
+  m_InferenceDevice: 1
+  m_BehaviorType: 0
+  m_BehaviorName: DroneSwarm_Target2
+  TeamId: 0
+  m_UseChildSensors: 1
+  m_UseChildActuators: 1
+  m_DeterministicInference: 0
+  m_ObservableAttributeHandling: 0
+--- !u!135 &1367181385
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1367181380}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &1367181386
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1367181380}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 7df5b10ce30598e4684ba0303f54bd89, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 0
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &1367181387
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1367181380}
+  m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1367181388
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1367181380}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86f2ee844b3191948b91ba42c2fe7eb8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  agentParameters:
+    maxStep: 0
+  hasUpgradedFromAgentParameters: 1
+  MaxStep: 3000
+  DebugMode: 0
+  RandomizeInitialPosition: 1
+  Stage1: 0
+  Stage2: 0
+  Stage3: 0
+  UAV: {fileID: 1367181381}
+  rep_gain: 1
+  attractiveGain: 10
+  repulsiveGain: 5
+  currentTarget: {fileID: 1439770922}
+  ObstacleDetectionRange: 10
+  ObstacleLayer:
+    serializedVersion: 2
+    m_Bits: 256
+  RotationSpeed: 10
+  velocidadMax: 20
+  useDestinationMoverLogic: 0
+  fallbackToDestinationMover: 0.3
+  useBearingBasedObservations: 1
+  smoothTurning: 1
+  maxTurnRate: 180
+  useIMUObservations: 1
+  maxAcceleration: 50
+  maxAngularVelocity: 10
+  currentEulerAngles: {x: 0, y: 0, z: 0}
+  currentAcceleration: {x: 0, y: 0, z: 0}
+  currentAngularVelocity: {x: 0, y: 0, z: 0}
+  hasReachedTarget: 0
+  completionOrder: -1
+  currentAttractiveForce: {x: 0, y: 0, z: 0}
+  currentDirectionToTarget: {x: 0, y: 0, z: 0}
+  currentDistanceToTarget: 0
+  sensorUpdateFrequency: 10
+  formationUpdateFrequency: 5
+  lastGPSUpdate: 0
+  lastIMUUpdate: 0
+  useGPSNavigation: 1
+  gpsSensor: {fileID: 0}
+  hybridNavigation: 1
+  gpsToUnitySwitch: 50
+  gpsWaypoints: []
+  useGPSWaypoints: 0
+  currentGPS:
+    latitude: 0
+    longitude: 0
+    altitude: 0
+    horizontalAccuracy: 0
+    verticalAccuracy: 0
+    speed: 0
+    course: 0
+    isValid: 0
+  targetGPS:
+    latitude: 0
+    longitude: 0
+    altitude: 0
+    horizontalAccuracy: 0
+    verticalAccuracy: 0
+    speed: 0
+    course: 0
+    isValid: 0
+  isGPSValid: 0
+  currentGPSBearing: 0
+  gpsDistanceToTarget: 0
+  currentNavMode: 0
+--- !u!114 &1367181390
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1367181380}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 88b6042bc9a5d4aa58d931eae49442e5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  agentParameters:
+    maxStep: 0
+  hasUpgradedFromAgentParameters: 1
+  MaxStep: 3000
+--- !u!54 &1367181391
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1367181380}
+  serializedVersion: 4
+  m_Mass: 1
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
+--- !u!1 &1439770921
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1439770922}
+  - component: {fileID: 1439770927}
+  - component: {fileID: 1439770926}
+  - component: {fileID: 1439770925}
+  - component: {fileID: 1439770924}
+  - component: {fileID: 1439770923}
+  m_Layer: 9
+  m_Name: Target2
+  m_TagString: Target2
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1439770922
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1439770921}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -4.7, y: 8.08, z: 31.9}
+  m_LocalScale: {x: 7, y: 7, z: 7}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2070803413}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!54 &1439770923
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1439770921}
+  serializedVersion: 4
+  m_Mass: 1
+  m_Drag: 0.1
+  m_AngularDrag: 0.1
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
+--- !u!114 &1439770924
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1439770921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f0915258e36014e488f395fa84c082d5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  moveInterval: 10
+  moveSpeed: 0.5
+  minMoveDistance: 20
+  maxMoveDistance: 35
+  obstacleMask:
+    serializedVersion: 2
+    m_Bits: 256
+  minDistanceFromCenter: 20
+  positionCheckRadius: 2
+  minDistanceBetweenTargets: 30
+  useUniformSpherePlacement: 1
+  minX: -50
+  maxX: 50
+  minZ: -100
+  maxZ: 100
+  fixedTargetY: 0
+--- !u!65 &1439770925
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1439770921}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &1439770926
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1439770921}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: ecccb823b0e8f7242b2b3e1a98cb9c36, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 0
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &1439770927
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1439770921}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &1502774876
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1502774877}
+  - component: {fileID: 1502774883}
+  - component: {fileID: 1502774882}
+  - component: {fileID: 1502774881}
+  - component: {fileID: 1502774880}
+  - component: {fileID: 1502774879}
+  - component: {fileID: 1502774878}
+  - component: {fileID: 1502774884}
+  - component: {fileID: 1502774886}
+  - component: {fileID: 1502774887}
+  m_Layer: 11
+  m_Name: UAV (10)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1502774877
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1502774876}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 3, y: 3, z: 3}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2070803413}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1502774878
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1502774876}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a5c9d521e5ef4759a8246a07d52221e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  DecisionPeriod: 20
+  DecisionStep: 10
+  TakeActionsBetweenDecisions: 1
+--- !u!114 &1502774879
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1502774876}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f14ddd5461628bf4d84397457667723c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  agentParameters:
+    maxStep: 0
+  hasUpgradedFromAgentParameters: 1
+  MaxStep: 3000
+  DebugMode: 0
+  RandomizeInitialPosition: 1
+  Stage1: 0
+  Stage2: 0
+  Stage3: 0
+  UAV: {fileID: 1502774877}
+  rep_gain: 1
+  attractiveGain: 10
+  repulsiveGain: 5
+  currentTarget: {fileID: 1439770922}
+  ObstacleDetectionRange: 10
+  ObstacleLayer:
+    serializedVersion: 2
+    m_Bits: 256
+  RotationSpeed: 10
+  velocidadMax: 5
+  useDestinationMoverLogic: 0
+  fallbackToDestinationMover: 0.3
+  useBearingBasedObservations: 1
+  smoothTurning: 1
+  maxTurnRate: 180
+  useIMUObservations: 1
+  maxAcceleration: 50
+  maxAngularVelocity: 10
+  currentEulerAngles: {x: 0, y: 0, z: 0}
+  currentAcceleration: {x: 0, y: 0, z: 0}
+  currentAngularVelocity: {x: 0, y: 0, z: 0}
+  hasReachedTarget: 0
+  completionOrder: -1
+  currentAttractiveForce: {x: 0, y: 0, z: 0}
+  currentDirectionToTarget: {x: 0, y: 0, z: 0}
+  currentDistanceToTarget: 0
+  sensorUpdateFrequency: 10
+  formationUpdateFrequency: 5
+  lastGPSUpdate: 0
+  lastIMUUpdate: 0
+  useGPSNavigation: 1
+  gpsSensor: {fileID: 0}
+  hybridNavigation: 1
+  gpsToUnitySwitch: 50
+  gpsWaypoints: []
+  useGPSWaypoints: 0
+  currentGPS:
+    latitude: 0
+    longitude: 0
+    altitude: 0
+    horizontalAccuracy: 0
+    verticalAccuracy: 0
+    speed: 0
+    course: 0
+    isValid: 0
+  targetGPS:
+    latitude: 0
+    longitude: 0
+    altitude: 0
+    horizontalAccuracy: 0
+    verticalAccuracy: 0
+    speed: 0
+    course: 0
+    isValid: 0
+  isGPSValid: 0
+  currentGPSBearing: 0
+  gpsDistanceToTarget: 0
+  currentNavMode: 0
+  totalStepReward: 0
+  ClusterRadius: 10
+  minSafeDistance: 1
+  progressWeight: 1
+  alignmentWeight: 1
+  proximityWeight: 1
+  cohesionWeight: 1.5
+  targetBalanceWeight: 1
+  communicationWeight: 1
+  obstacleAvoidanceWeight: 1
+  uavAvoidanceWeight: 0.5
+  timeEfficiencyWeight: 1
+  imuStabilityWeight: 0.1
+  gpsNavigationWeight: 0.15
+  bearingPrecisionWeight: 0.1
+  sensorFusionWeight: 0.05
+  maxAllowableAccel: 20
+  maxAllowableAngVel: 5
+  stabilityThreshold: 0.5
+  minGPSAccuracy: 10
+  maxGPSAccuracy: 3
+  optimalNavigationDistance: 100
+  rewardBudgetPerStep: 1
+  useAdaptiveGaussian: 1
+  enableRewardDebug: 0
+--- !u!114 &1502774880
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1502774876}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d1c4e0b1822b495aa52bc52839ecb30, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_BrainParameters:
+    VectorObservationSize: 179
+    NumStackedVectorObservations: 8
+    m_ActionSpec:
+      m_NumContinuousActions: 3
+      BranchSizes: 05000000
+    VectorActionSize: 
+    VectorActionDescriptions: []
+    VectorActionSpaceType: 1
+    hasUpgradedBrainParametersWithActionSpec: 1
+  m_Model: {fileID: 0}
+  m_InferenceDevice: 1
+  m_BehaviorType: 0
+  m_BehaviorName: DroneSwarm_Target1
+  TeamId: 0
+  m_UseChildSensors: 1
+  m_UseChildActuators: 1
+  m_DeterministicInference: 0
+  m_ObservableAttributeHandling: 0
+--- !u!135 &1502774881
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1502774876}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &1502774882
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1502774876}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 7df5b10ce30598e4684ba0303f54bd89, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 0
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &1502774883
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1502774876}
+  m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1502774884
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1502774876}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86f2ee844b3191948b91ba42c2fe7eb8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  agentParameters:
+    maxStep: 0
+  hasUpgradedFromAgentParameters: 1
+  MaxStep: 3000
+  DebugMode: 0
+  RandomizeInitialPosition: 1
+  Stage1: 0
+  Stage2: 0
+  Stage3: 0
+  UAV: {fileID: 1502774877}
+  rep_gain: 1
+  attractiveGain: 10
+  repulsiveGain: 5
+  currentTarget: {fileID: 1439770922}
+  ObstacleDetectionRange: 10
+  ObstacleLayer:
+    serializedVersion: 2
+    m_Bits: 256
+  RotationSpeed: 10
+  velocidadMax: 20
+  useDestinationMoverLogic: 0
+  fallbackToDestinationMover: 0.3
+  useBearingBasedObservations: 1
+  smoothTurning: 1
+  maxTurnRate: 180
+  useIMUObservations: 1
+  maxAcceleration: 50
+  maxAngularVelocity: 10
+  currentEulerAngles: {x: 0, y: 0, z: 0}
+  currentAcceleration: {x: 0, y: 0, z: 0}
+  currentAngularVelocity: {x: 0, y: 0, z: 0}
+  hasReachedTarget: 0
+  completionOrder: -1
+  currentAttractiveForce: {x: 0, y: 0, z: 0}
+  currentDirectionToTarget: {x: 0, y: 0, z: 0}
+  currentDistanceToTarget: 0
+  sensorUpdateFrequency: 10
+  formationUpdateFrequency: 5
+  lastGPSUpdate: 0
+  lastIMUUpdate: 0
+  useGPSNavigation: 1
+  gpsSensor: {fileID: 0}
+  hybridNavigation: 1
+  gpsToUnitySwitch: 50
+  gpsWaypoints: []
+  useGPSWaypoints: 0
+  currentGPS:
+    latitude: 0
+    longitude: 0
+    altitude: 0
+    horizontalAccuracy: 0
+    verticalAccuracy: 0
+    speed: 0
+    course: 0
+    isValid: 0
+  targetGPS:
+    latitude: 0
+    longitude: 0
+    altitude: 0
+    horizontalAccuracy: 0
+    verticalAccuracy: 0
+    speed: 0
+    course: 0
+    isValid: 0
+  isGPSValid: 0
+  currentGPSBearing: 0
+  gpsDistanceToTarget: 0
+  currentNavMode: 0
+--- !u!114 &1502774886
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1502774876}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 88b6042bc9a5d4aa58d931eae49442e5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  agentParameters:
+    maxStep: 0
+  hasUpgradedFromAgentParameters: 1
+  MaxStep: 3000
+--- !u!54 &1502774887
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1502774876}
+  serializedVersion: 4
+  m_Mass: 1
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
+--- !u!1 &1578604708
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1578604709}
+  - component: {fileID: 1578604715}
+  - component: {fileID: 1578604714}
+  - component: {fileID: 1578604713}
+  - component: {fileID: 1578604712}
+  - component: {fileID: 1578604711}
+  - component: {fileID: 1578604710}
+  - component: {fileID: 1578604716}
+  - component: {fileID: 1578604718}
+  - component: {fileID: 1578604719}
+  m_Layer: 11
+  m_Name: UAV (3)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1578604709
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1578604708}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 3, y: 3, z: 3}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2070803413}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1578604710
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1578604708}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a5c9d521e5ef4759a8246a07d52221e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  DecisionPeriod: 20
+  DecisionStep: 10
+  TakeActionsBetweenDecisions: 1
+--- !u!114 &1578604711
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1578604708}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f14ddd5461628bf4d84397457667723c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  agentParameters:
+    maxStep: 0
+  hasUpgradedFromAgentParameters: 1
+  MaxStep: 3000
+  DebugMode: 0
+  RandomizeInitialPosition: 1
+  Stage1: 0
+  Stage2: 0
+  Stage3: 0
+  UAV: {fileID: 1578604709}
+  rep_gain: 1
+  attractiveGain: 10
+  repulsiveGain: 5
+  currentTarget: {fileID: 1895648373}
+  ObstacleDetectionRange: 10
+  ObstacleLayer:
+    serializedVersion: 2
+    m_Bits: 256
+  RotationSpeed: 10
+  velocidadMax: 5
+  useDestinationMoverLogic: 0
+  fallbackToDestinationMover: 0.3
+  useBearingBasedObservations: 1
+  smoothTurning: 1
+  maxTurnRate: 180
+  useIMUObservations: 1
+  maxAcceleration: 50
+  maxAngularVelocity: 10
+  currentEulerAngles: {x: 0, y: 0, z: 0}
+  currentAcceleration: {x: 0, y: 0, z: 0}
+  currentAngularVelocity: {x: 0, y: 0, z: 0}
+  hasReachedTarget: 0
+  completionOrder: -1
+  currentAttractiveForce: {x: 0, y: 0, z: 0}
+  currentDirectionToTarget: {x: 0, y: 0, z: 0}
+  currentDistanceToTarget: 0
+  sensorUpdateFrequency: 10
+  formationUpdateFrequency: 5
+  lastGPSUpdate: 0
+  lastIMUUpdate: 0
+  useGPSNavigation: 1
+  gpsSensor: {fileID: 0}
+  hybridNavigation: 1
+  gpsToUnitySwitch: 50
+  gpsWaypoints: []
+  useGPSWaypoints: 0
+  currentGPS:
+    latitude: 0
+    longitude: 0
+    altitude: 0
+    horizontalAccuracy: 0
+    verticalAccuracy: 0
+    speed: 0
+    course: 0
+    isValid: 0
+  targetGPS:
+    latitude: 0
+    longitude: 0
+    altitude: 0
+    horizontalAccuracy: 0
+    verticalAccuracy: 0
+    speed: 0
+    course: 0
+    isValid: 0
+  isGPSValid: 0
+  currentGPSBearing: 0
+  gpsDistanceToTarget: 0
+  currentNavMode: 0
+  totalStepReward: 0
+  ClusterRadius: 10
+  minSafeDistance: 1
+  progressWeight: 1
+  alignmentWeight: 1
+  proximityWeight: 1
+  cohesionWeight: 1.5
+  targetBalanceWeight: 1
+  communicationWeight: 1
+  obstacleAvoidanceWeight: 1
+  uavAvoidanceWeight: 0.5
+  timeEfficiencyWeight: 1
+  imuStabilityWeight: 0.1
+  gpsNavigationWeight: 0.15
+  bearingPrecisionWeight: 0.1
+  sensorFusionWeight: 0.05
+  maxAllowableAccel: 20
+  maxAllowableAngVel: 5
+  stabilityThreshold: 0.5
+  minGPSAccuracy: 10
+  maxGPSAccuracy: 3
+  optimalNavigationDistance: 100
+  rewardBudgetPerStep: 1
+  useAdaptiveGaussian: 1
+  enableRewardDebug: 0
+--- !u!114 &1578604712
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1578604708}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d1c4e0b1822b495aa52bc52839ecb30, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_BrainParameters:
+    VectorObservationSize: 179
+    NumStackedVectorObservations: 8
+    m_ActionSpec:
+      m_NumContinuousActions: 3
+      BranchSizes: 05000000
+    VectorActionSize: 
+    VectorActionDescriptions: []
+    VectorActionSpaceType: 1
+    hasUpgradedBrainParametersWithActionSpec: 1
+  m_Model: {fileID: 0}
+  m_InferenceDevice: 1
+  m_BehaviorType: 0
+  m_BehaviorName: DroneSwarm_Target1
+  TeamId: 0
+  m_UseChildSensors: 1
+  m_UseChildActuators: 1
+  m_DeterministicInference: 0
+  m_ObservableAttributeHandling: 0
+--- !u!135 &1578604713
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1578604708}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &1578604714
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1578604708}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 7df5b10ce30598e4684ba0303f54bd89, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 0
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &1578604715
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1578604708}
+  m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1578604716
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1578604708}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86f2ee844b3191948b91ba42c2fe7eb8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  agentParameters:
+    maxStep: 0
+  hasUpgradedFromAgentParameters: 1
+  MaxStep: 3000
+  DebugMode: 0
+  RandomizeInitialPosition: 1
+  Stage1: 0
+  Stage2: 0
+  Stage3: 0
+  UAV: {fileID: 1578604709}
+  rep_gain: 1
+  attractiveGain: 10
+  repulsiveGain: 5
+  currentTarget: {fileID: 1895648373}
+  ObstacleDetectionRange: 10
+  ObstacleLayer:
+    serializedVersion: 2
+    m_Bits: 256
+  RotationSpeed: 10
+  velocidadMax: 20
+  useDestinationMoverLogic: 0
+  fallbackToDestinationMover: 0.3
+  useBearingBasedObservations: 1
+  smoothTurning: 1
+  maxTurnRate: 180
+  useIMUObservations: 1
+  maxAcceleration: 50
+  maxAngularVelocity: 10
+  currentEulerAngles: {x: 0, y: 0, z: 0}
+  currentAcceleration: {x: 0, y: 0, z: 0}
+  currentAngularVelocity: {x: 0, y: 0, z: 0}
+  hasReachedTarget: 0
+  completionOrder: -1
+  currentAttractiveForce: {x: 0, y: 0, z: 0}
+  currentDirectionToTarget: {x: 0, y: 0, z: 0}
+  currentDistanceToTarget: 0
+  sensorUpdateFrequency: 10
+  formationUpdateFrequency: 5
+  lastGPSUpdate: 0
+  lastIMUUpdate: 0
+  useGPSNavigation: 1
+  gpsSensor: {fileID: 0}
+  hybridNavigation: 1
+  gpsToUnitySwitch: 50
+  gpsWaypoints: []
+  useGPSWaypoints: 0
+  currentGPS:
+    latitude: 0
+    longitude: 0
+    altitude: 0
+    horizontalAccuracy: 0
+    verticalAccuracy: 0
+    speed: 0
+    course: 0
+    isValid: 0
+  targetGPS:
+    latitude: 0
+    longitude: 0
+    altitude: 0
+    horizontalAccuracy: 0
+    verticalAccuracy: 0
+    speed: 0
+    course: 0
+    isValid: 0
+  isGPSValid: 0
+  currentGPSBearing: 0
+  gpsDistanceToTarget: 0
+  currentNavMode: 0
+--- !u!114 &1578604718
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1578604708}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 88b6042bc9a5d4aa58d931eae49442e5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  agentParameters:
+    maxStep: 0
+  hasUpgradedFromAgentParameters: 1
+  MaxStep: 3000
+--- !u!54 &1578604719
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1578604708}
+  serializedVersion: 4
+  m_Mass: 1
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
+--- !u!1 &1586225278
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1586225279}
+  - component: {fileID: 1586225285}
+  - component: {fileID: 1586225284}
+  - component: {fileID: 1586225283}
+  - component: {fileID: 1586225282}
+  - component: {fileID: 1586225281}
+  - component: {fileID: 1586225280}
+  - component: {fileID: 1586225286}
+  - component: {fileID: 1586225288}
+  - component: {fileID: 1586225289}
+  m_Layer: 11
+  m_Name: UAV (4)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1586225279
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1586225278}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 3, y: 3, z: 3}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2070803413}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1586225280
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1586225278}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a5c9d521e5ef4759a8246a07d52221e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  DecisionPeriod: 20
+  DecisionStep: 10
+  TakeActionsBetweenDecisions: 1
+--- !u!114 &1586225281
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1586225278}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f14ddd5461628bf4d84397457667723c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  agentParameters:
+    maxStep: 0
+  hasUpgradedFromAgentParameters: 1
+  MaxStep: 3000
+  DebugMode: 0
+  RandomizeInitialPosition: 1
+  Stage1: 0
+  Stage2: 0
+  Stage3: 0
+  UAV: {fileID: 1586225279}
+  rep_gain: 1
+  attractiveGain: 10
+  repulsiveGain: 5
+  currentTarget: {fileID: 1439770922}
+  ObstacleDetectionRange: 10
+  ObstacleLayer:
+    serializedVersion: 2
+    m_Bits: 256
+  RotationSpeed: 10
+  velocidadMax: 5
+  useDestinationMoverLogic: 0
+  fallbackToDestinationMover: 0.3
+  useBearingBasedObservations: 1
+  smoothTurning: 1
+  maxTurnRate: 180
+  useIMUObservations: 1
+  maxAcceleration: 50
+  maxAngularVelocity: 10
+  currentEulerAngles: {x: 0, y: 0, z: 0}
+  currentAcceleration: {x: 0, y: 0, z: 0}
+  currentAngularVelocity: {x: 0, y: 0, z: 0}
+  hasReachedTarget: 0
+  completionOrder: -1
+  currentAttractiveForce: {x: 0, y: 0, z: 0}
+  currentDirectionToTarget: {x: 0, y: 0, z: 0}
+  currentDistanceToTarget: 0
+  sensorUpdateFrequency: 10
+  formationUpdateFrequency: 5
+  lastGPSUpdate: 0
+  lastIMUUpdate: 0
+  useGPSNavigation: 1
+  gpsSensor: {fileID: 0}
+  hybridNavigation: 1
+  gpsToUnitySwitch: 50
+  gpsWaypoints: []
+  useGPSWaypoints: 0
+  currentGPS:
+    latitude: 0
+    longitude: 0
+    altitude: 0
+    horizontalAccuracy: 0
+    verticalAccuracy: 0
+    speed: 0
+    course: 0
+    isValid: 0
+  targetGPS:
+    latitude: 0
+    longitude: 0
+    altitude: 0
+    horizontalAccuracy: 0
+    verticalAccuracy: 0
+    speed: 0
+    course: 0
+    isValid: 0
+  isGPSValid: 0
+  currentGPSBearing: 0
+  gpsDistanceToTarget: 0
+  currentNavMode: 0
+  totalStepReward: 0
+  ClusterRadius: 10
+  minSafeDistance: 1
+  progressWeight: 1
+  alignmentWeight: 1
+  proximityWeight: 1
+  cohesionWeight: 1.5
+  targetBalanceWeight: 1
+  communicationWeight: 1
+  obstacleAvoidanceWeight: 1
+  uavAvoidanceWeight: 0.5
+  timeEfficiencyWeight: 1
+  imuStabilityWeight: 0.1
+  gpsNavigationWeight: 0.15
+  bearingPrecisionWeight: 0.1
+  sensorFusionWeight: 0.05
+  maxAllowableAccel: 20
+  maxAllowableAngVel: 5
+  stabilityThreshold: 0.5
+  minGPSAccuracy: 10
+  maxGPSAccuracy: 3
+  optimalNavigationDistance: 100
+  rewardBudgetPerStep: 1
+  useAdaptiveGaussian: 1
+  enableRewardDebug: 0
+--- !u!114 &1586225282
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1586225278}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d1c4e0b1822b495aa52bc52839ecb30, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_BrainParameters:
+    VectorObservationSize: 179
+    NumStackedVectorObservations: 8
+    m_ActionSpec:
+      m_NumContinuousActions: 3
+      BranchSizes: 05000000
+    VectorActionSize: 
+    VectorActionDescriptions: []
+    VectorActionSpaceType: 1
+    hasUpgradedBrainParametersWithActionSpec: 1
+  m_Model: {fileID: 0}
+  m_InferenceDevice: 1
+  m_BehaviorType: 0
+  m_BehaviorName: DroneSwarm_Target2
+  TeamId: 0
+  m_UseChildSensors: 1
+  m_UseChildActuators: 1
+  m_DeterministicInference: 0
+  m_ObservableAttributeHandling: 0
+--- !u!135 &1586225283
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1586225278}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &1586225284
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1586225278}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 7df5b10ce30598e4684ba0303f54bd89, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 0
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &1586225285
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1586225278}
+  m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1586225286
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1586225278}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86f2ee844b3191948b91ba42c2fe7eb8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  agentParameters:
+    maxStep: 0
+  hasUpgradedFromAgentParameters: 1
+  MaxStep: 3000
+  DebugMode: 0
+  RandomizeInitialPosition: 1
+  Stage1: 0
+  Stage2: 0
+  Stage3: 0
+  UAV: {fileID: 1586225279}
+  rep_gain: 1
+  attractiveGain: 10
+  repulsiveGain: 5
+  currentTarget: {fileID: 1439770922}
+  ObstacleDetectionRange: 10
+  ObstacleLayer:
+    serializedVersion: 2
+    m_Bits: 256
+  RotationSpeed: 10
+  velocidadMax: 20
+  useDestinationMoverLogic: 0
+  fallbackToDestinationMover: 0.3
+  useBearingBasedObservations: 1
+  smoothTurning: 1
+  maxTurnRate: 180
+  useIMUObservations: 1
+  maxAcceleration: 50
+  maxAngularVelocity: 10
+  currentEulerAngles: {x: 0, y: 0, z: 0}
+  currentAcceleration: {x: 0, y: 0, z: 0}
+  currentAngularVelocity: {x: 0, y: 0, z: 0}
+  hasReachedTarget: 0
+  completionOrder: -1
+  currentAttractiveForce: {x: 0, y: 0, z: 0}
+  currentDirectionToTarget: {x: 0, y: 0, z: 0}
+  currentDistanceToTarget: 0
+  sensorUpdateFrequency: 10
+  formationUpdateFrequency: 5
+  lastGPSUpdate: 0
+  lastIMUUpdate: 0
+  useGPSNavigation: 1
+  gpsSensor: {fileID: 0}
+  hybridNavigation: 1
+  gpsToUnitySwitch: 50
+  gpsWaypoints: []
+  useGPSWaypoints: 0
+  currentGPS:
+    latitude: 0
+    longitude: 0
+    altitude: 0
+    horizontalAccuracy: 0
+    verticalAccuracy: 0
+    speed: 0
+    course: 0
+    isValid: 0
+  targetGPS:
+    latitude: 0
+    longitude: 0
+    altitude: 0
+    horizontalAccuracy: 0
+    verticalAccuracy: 0
+    speed: 0
+    course: 0
+    isValid: 0
+  isGPSValid: 0
+  currentGPSBearing: 0
+  gpsDistanceToTarget: 0
+  currentNavMode: 0
+--- !u!114 &1586225288
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1586225278}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 88b6042bc9a5d4aa58d931eae49442e5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  agentParameters:
+    maxStep: 0
+  hasUpgradedFromAgentParameters: 1
+  MaxStep: 3000
+--- !u!54 &1586225289
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1586225278}
+  serializedVersion: 4
+  m_Mass: 1
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
+--- !u!1 &1895648372
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1895648373}
+  - component: {fileID: 1895648377}
+  - component: {fileID: 1895648376}
+  - component: {fileID: 1895648375}
+  - component: {fileID: 1895648378}
+  - component: {fileID: 1895648379}
+  m_Layer: 9
+  m_Name: Target1
+  m_TagString: Target1
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1895648373
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1895648372}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 8.08, z: 0}
+  m_LocalScale: {x: 7, y: 7, z: 7}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2070803413}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &1895648375
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1895648372}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &1895648376
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1895648372}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 1fadcb8a4b5598e4c8ca228ceecafd2f, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 0
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &1895648377
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1895648372}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!54 &1895648378
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1895648372}
+  serializedVersion: 4
+  m_Mass: 1
+  m_Drag: 0.1
+  m_AngularDrag: 0.1
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
+--- !u!114 &1895648379
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1895648372}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f0915258e36014e488f395fa84c082d5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  moveInterval: 10
+  moveSpeed: 0.5
+  minMoveDistance: 20
+  maxMoveDistance: 35
+  obstacleMask:
+    serializedVersion: 2
+    m_Bits: 0
+  minDistanceFromCenter: 20
+  positionCheckRadius: 2
+  minDistanceBetweenTargets: 30
+  useUniformSpherePlacement: 1
+  minX: -50
+  maxX: 50
+  minZ: -100
+  maxZ: 100
+  fixedTargetY: 0
+--- !u!1 &1965151255
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1965151256}
+  - component: {fileID: 1965151262}
+  - component: {fileID: 1965151261}
+  - component: {fileID: 1965151260}
+  - component: {fileID: 1965151259}
+  - component: {fileID: 1965151258}
+  - component: {fileID: 1965151257}
+  - component: {fileID: 1965151263}
+  - component: {fileID: 1965151265}
+  - component: {fileID: 1965151266}
+  m_Layer: 11
+  m_Name: UAV (9)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1965151256
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1965151255}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 3, y: 3, z: 3}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2070803413}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1965151257
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1965151255}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a5c9d521e5ef4759a8246a07d52221e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  DecisionPeriod: 20
+  DecisionStep: 10
+  TakeActionsBetweenDecisions: 1
+--- !u!114 &1965151258
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1965151255}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f14ddd5461628bf4d84397457667723c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  agentParameters:
+    maxStep: 0
+  hasUpgradedFromAgentParameters: 1
+  MaxStep: 3000
+  DebugMode: 0
+  RandomizeInitialPosition: 1
+  Stage1: 0
+  Stage2: 0
+  Stage3: 0
+  UAV: {fileID: 1965151256}
+  rep_gain: 1
+  attractiveGain: 10
+  repulsiveGain: 5
+  currentTarget: {fileID: 1895648373}
+  ObstacleDetectionRange: 10
+  ObstacleLayer:
+    serializedVersion: 2
+    m_Bits: 256
+  RotationSpeed: 10
+  velocidadMax: 5
+  useDestinationMoverLogic: 0
+  fallbackToDestinationMover: 0.3
+  useBearingBasedObservations: 1
+  smoothTurning: 1
+  maxTurnRate: 180
+  useIMUObservations: 1
+  maxAcceleration: 50
+  maxAngularVelocity: 10
+  currentEulerAngles: {x: 0, y: 0, z: 0}
+  currentAcceleration: {x: 0, y: 0, z: 0}
+  currentAngularVelocity: {x: 0, y: 0, z: 0}
+  hasReachedTarget: 0
+  completionOrder: -1
+  currentAttractiveForce: {x: 0, y: 0, z: 0}
+  currentDirectionToTarget: {x: 0, y: 0, z: 0}
+  currentDistanceToTarget: 0
+  sensorUpdateFrequency: 10
+  formationUpdateFrequency: 5
+  lastGPSUpdate: 0
+  lastIMUUpdate: 0
+  useGPSNavigation: 1
+  gpsSensor: {fileID: 0}
+  hybridNavigation: 1
+  gpsToUnitySwitch: 50
+  gpsWaypoints: []
+  useGPSWaypoints: 0
+  currentGPS:
+    latitude: 0
+    longitude: 0
+    altitude: 0
+    horizontalAccuracy: 0
+    verticalAccuracy: 0
+    speed: 0
+    course: 0
+    isValid: 0
+  targetGPS:
+    latitude: 0
+    longitude: 0
+    altitude: 0
+    horizontalAccuracy: 0
+    verticalAccuracy: 0
+    speed: 0
+    course: 0
+    isValid: 0
+  isGPSValid: 0
+  currentGPSBearing: 0
+  gpsDistanceToTarget: 0
+  currentNavMode: 0
+  totalStepReward: 0
+  ClusterRadius: 10
+  minSafeDistance: 1
+  progressWeight: 1
+  alignmentWeight: 1
+  proximityWeight: 1
+  cohesionWeight: 1.5
+  targetBalanceWeight: 1
+  communicationWeight: 1
+  obstacleAvoidanceWeight: 1
+  uavAvoidanceWeight: 0.5
+  timeEfficiencyWeight: 1
+  imuStabilityWeight: 0.1
+  gpsNavigationWeight: 0.15
+  bearingPrecisionWeight: 0.1
+  sensorFusionWeight: 0.05
+  maxAllowableAccel: 20
+  maxAllowableAngVel: 5
+  stabilityThreshold: 0.5
+  minGPSAccuracy: 10
+  maxGPSAccuracy: 3
+  optimalNavigationDistance: 100
+  rewardBudgetPerStep: 1
+  useAdaptiveGaussian: 1
+  enableRewardDebug: 0
+--- !u!114 &1965151259
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1965151255}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d1c4e0b1822b495aa52bc52839ecb30, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_BrainParameters:
+    VectorObservationSize: 179
+    NumStackedVectorObservations: 8
+    m_ActionSpec:
+      m_NumContinuousActions: 3
+      BranchSizes: 05000000
+    VectorActionSize: 
+    VectorActionDescriptions: []
+    VectorActionSpaceType: 1
+    hasUpgradedBrainParametersWithActionSpec: 1
+  m_Model: {fileID: 0}
+  m_InferenceDevice: 1
+  m_BehaviorType: 0
+  m_BehaviorName: DroneSwarm_Target1
+  TeamId: 0
+  m_UseChildSensors: 1
+  m_UseChildActuators: 1
+  m_DeterministicInference: 0
+  m_ObservableAttributeHandling: 0
+--- !u!135 &1965151260
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1965151255}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &1965151261
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1965151255}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 7df5b10ce30598e4684ba0303f54bd89, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 0
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &1965151262
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1965151255}
+  m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1965151263
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1965151255}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86f2ee844b3191948b91ba42c2fe7eb8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  agentParameters:
+    maxStep: 0
+  hasUpgradedFromAgentParameters: 1
+  MaxStep: 3000
+  DebugMode: 0
+  RandomizeInitialPosition: 1
+  Stage1: 0
+  Stage2: 0
+  Stage3: 0
+  UAV: {fileID: 1965151256}
+  rep_gain: 1
+  attractiveGain: 10
+  repulsiveGain: 5
+  currentTarget: {fileID: 1895648373}
+  ObstacleDetectionRange: 10
+  ObstacleLayer:
+    serializedVersion: 2
+    m_Bits: 256
+  RotationSpeed: 10
+  velocidadMax: 20
+  useDestinationMoverLogic: 0
+  fallbackToDestinationMover: 0.3
+  useBearingBasedObservations: 1
+  smoothTurning: 1
+  maxTurnRate: 180
+  useIMUObservations: 1
+  maxAcceleration: 50
+  maxAngularVelocity: 10
+  currentEulerAngles: {x: 0, y: 0, z: 0}
+  currentAcceleration: {x: 0, y: 0, z: 0}
+  currentAngularVelocity: {x: 0, y: 0, z: 0}
+  hasReachedTarget: 0
+  completionOrder: -1
+  currentAttractiveForce: {x: 0, y: 0, z: 0}
+  currentDirectionToTarget: {x: 0, y: 0, z: 0}
+  currentDistanceToTarget: 0
+  sensorUpdateFrequency: 10
+  formationUpdateFrequency: 5
+  lastGPSUpdate: 0
+  lastIMUUpdate: 0
+  useGPSNavigation: 1
+  gpsSensor: {fileID: 0}
+  hybridNavigation: 1
+  gpsToUnitySwitch: 50
+  gpsWaypoints: []
+  useGPSWaypoints: 0
+  currentGPS:
+    latitude: 0
+    longitude: 0
+    altitude: 0
+    horizontalAccuracy: 0
+    verticalAccuracy: 0
+    speed: 0
+    course: 0
+    isValid: 0
+  targetGPS:
+    latitude: 0
+    longitude: 0
+    altitude: 0
+    horizontalAccuracy: 0
+    verticalAccuracy: 0
+    speed: 0
+    course: 0
+    isValid: 0
+  isGPSValid: 0
+  currentGPSBearing: 0
+  gpsDistanceToTarget: 0
+  currentNavMode: 0
+--- !u!114 &1965151265
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1965151255}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 88b6042bc9a5d4aa58d931eae49442e5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  agentParameters:
+    maxStep: 0
+  hasUpgradedFromAgentParameters: 1
+  MaxStep: 3000
+--- !u!54 &1965151266
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1965151255}
+  serializedVersion: 4
+  m_Mass: 1
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
+--- !u!1 &2070803412
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2070803413}
+  - component: {fileID: 2070803414}
+  m_Layer: 0
+  m_Name: ALL AT ONCE
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2070803413
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2070803412}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1287996337}
+  - {fileID: 1895648373}
+  - {fileID: 1439770922}
+  - {fileID: 1026218525}
+  - {fileID: 1367181381}
+  - {fileID: 1578604709}
+  - {fileID: 1586225279}
+  - {fileID: 1059482308}
+  - {fileID: 324051130}
+  - {fileID: 819459373}
+  - {fileID: 890410853}
+  - {fileID: 1965151256}
+  - {fileID: 1502774877}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2070803414
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2070803412}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1f626942067d2249b1cb21604f9c8f3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Stage: 3
+--- !u!1660057539 &9223372036854775807
+SceneRoots:
+  m_ObjectHideFlags: 0
+  m_Roots:
+  - {fileID: 534669905}
+  - {fileID: 170076735}
+  - {fileID: 2070803413}
+  - {fileID: 995499164}
+  - {fileID: 577125342}
